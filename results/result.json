@@ -1,0 +1,17 @@
+{
+ "name": "vlm4_r1_onevision",
+ "group": "P4_VLM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.65,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.378,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 04:49",
+ "notes": "R1-Onevision 7B (Yang et al. 2025), reasoning model, up to 512 new tokens, first option word after </think> (whole reply when the tag is missing); weights Fancy-MLLM/R1-Onevision-7B; shape 0.890, relation 0.410; parsable replies 188/200; peak VRAM 15.5 GiB; seed 777"
+}
